@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>🔥Bellissimo Pizza</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-inner">
+    <span class="phone">📞 1174</span>
+    <span>Franshiza</span>
+    <span>Biz haqimizda</span>
+    <span>Bo'sh ish o'rinlari</span>
+    <div class="spacer"></div>
+    <span>✨ O'zbekcha</span>
+  </div>
+</div>
+
+<header class="main-header">
+  <div class="header-inner">
+    <div class="logo">
+      <div class="logo-badge"></div>
+      <div class="logo-text">Bellissimo<br>Pizza</div>
+    </div>
+    <div class="location">
+      <span class="pin">📍</span>
+      <div>
+        <div class="loc-name">Samarqand</div>
+        <div class="loc-time">27 daqiqa</div>
+      </div>
+    </div>
+    <div class="delivery-info">
+      <span class="truck">🚚</span>
+      <span>35 daqiqa ichida tekin yetkazib beramiz yoki pitsa bepul</span>
+    </div>
+    <div class="header-right">
+      <div class="halal-badge">HALAL</div>
+      <div class="bonus-pill"><span class="coin">B</span>0</div>
+      <button class="btn-login">Kirish</button>
+    </div>
+  </div>
+</header>
+
+<div class="category-bar">
+  <div class="category-inner">
+    <button class="cat-pill active">Kombo</button>
+    <button class="cat-pill">Kruassan pitsa</button>
+    <button class="cat-pill">Pitsa</button>
+    <button class="cat-pill">Gazaklar</button>
+    <button class="cat-pill">Ichimliklar</button>
+    <button class="cat-pill">Salatlar</button>
+    <button class="cat-pill">Desertlar</button>
+    <button class="cat-pill">Souslar</button>
+    <div class="push"></div>
+    <button class="cart-btn" id="openCartBtn">Savatcha <span class="count" id="cartCount">0</span></button>
+  </div>
+</div>
+
+<div class="pickup-bar">
+  <div class="toggle-group">
+    <button class="off">Yetkazib Berish</button>
+    <button class="on">Olib Ketish</button>
+  </div>
+  <div class="filial-select">Filialni tanlang:</div>
+</div>
+
+<main>
+  <h2 class="section-title">Kombo</h2>
+  <div class="product-grid" id="productGrid"></div>
+</main>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <div class="logo">
+        <div class="logo-badge"></div>
+        <div class="logo-text">Bellissimo<br>Pizza</div>
+      </div>
+      <div class="footer-phone">RAQAMGA QO'NG'IROQ QILING — 1174</div>
+      <div class="socials">
+        <div class="social-icon">📷</div>
+        <div class="social-icon">💬</div>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h4>Kompaniya</h4>
+      <a>Biz haqimizda</a>
+      <a>Ommaviy oferta</a>
+      <a>Maxfiylik siyosati</a>
+      <a>Halol sertifikati</a>
+      <a>Restoranlar</a>
+    </div>
+    <div class="footer-col">
+      <h4>Hamkorlik</h4>
+      <a>Yetkazib beruvchi shakli</a>
+      <a>Bizning ish o'rinlarimiz</a>
+      <a>Allergenlar</a>
+    </div>
+    <div class="footer-col">
+      <h4>To'lov tizimlari</h4>
+      <div class="payments">
+        <div class="pay-pill">Payme</div>
+        <div class="pay-pill">Click</div>
+        <div class="pay-pill">Uzcard</div>
+      </div>
+    </div>
+  </div>
+  <div class="footer-bottom">&copy; 2016-2026 Bellissimo Pizza.</div>
+</footer>
+
+<div class="overlay" id="cartOverlay">
+  <div class="cart-panel">
+    <div class="cart-header">
+      <h3>Savatcha</h3>
+      <div class="close-btn" id="closeCartBtn">✕</div>
+    </div>
+    <div class="cart-body" id="cartBody"></div>
+    <div class="cart-footer">
+      <div class="total-row"><span>Umumiy narx</span><span id="cartTotal">0 so'm</span></div>
+      <button class="next-btn" id="nextBtn" disabled>Keyingisi</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-overlay" id="successModal">
+  <div class="modal-box">
+    <div class="modal-icon">✅</div>
+    <h3>Buyurtmangiz muvaffaqiyatli qabul qilindi!</h3>
+    <p>Tez orada kuryerimiz siz bilan bog'lanadi.</p>
+    <button class="modal-close" id="modalCloseBtn">Yopish</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
